@@ -1,0 +1,13 @@
+<?php
+    // require("config.php");
+
+    // $username = "admin";
+    // $password = password_hash("root123", PASSWORD_DEFAULT);
+    // $role = "admin";
+
+    // $stmt = $pdo->prepare("INSERT INTO `users` (username, `password`, `role`) VALUES (?, ?, ?)");
+    // $stmt->execute([$username, $password, $role]);
+
+    // echo $username . " " . $password . " " . $role;
+
+?>
